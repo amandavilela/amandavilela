@@ -12,7 +12,7 @@ I'm a frontend engineer focused on user-centered web experiences.
 
 - 📫 How to reach me: hello@amandavilela.me
 
-You can find some of what I have coded, written, and presented, as well as my professional experience on https://amandavilela.me/.
+You can find some of what I have written and presented, as well as my professional experience, on https://amandavilela.me/.
 
 <!--
 **amandavilela/amandavilela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
