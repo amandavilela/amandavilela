@@ -1,18 +1,18 @@
 # Hi there 👩‍💻
 
-I'm a frontend engineer focused on user-centered web experiences.
+I'm a software engineer focused on user-centered web experiences.
 
-- 🔭 I’m currently working on improving core web vitals and shaping performance & accessibility culture across frontend and QA teams.
+- 🔭 I help product teams with Core Web Vitals, frontend architecture, accessibility, and AI adoption across engineering and QA.
 
-- 🌱 I’m currently learning advanced performance profiling, browser rendering internals, and piano 🎹.
+- 🌱 I'm currently learning AI agent orchestration, advanced performance profiling, browser rendering internals, and piano 🎹.
 
-- 🤝 I’m looking to collaborate on web performance optimization and accessibility projects.
+- 🤝 I'm looking to collaborate, as a manager or an IC, on user-centered projects where performance and a good user experience are priorities.
 
 - 💬 Ask me about anything web-related.
 
 - 📫 How to reach me: hello@amandavilela.me
 
-You can find some of what I have written and presented, as well as my professional experience, on https://amandavilela.me.
+You can find what I've written and presented, along with my professional experience, at https://amandavilela.me.
 
 <!--
 **amandavilela/amandavilela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
